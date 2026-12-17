@@ -8,8 +8,10 @@ public/
 # hexo-pro runtime data
 data/
 blogInfoList.json
-# gallery (originals stay local, compressed versions are deployed)
+# local-only photo originals and runtime credentials
 gallery-photos/
-source/img/gallery/thumb/
-source/img/gallery/display/
-source/gallery.json
+moments-photos/
+.hexo-pro/*
+!.hexo-pro/document-identities.json
+.studio-backups/
+sync_config.json

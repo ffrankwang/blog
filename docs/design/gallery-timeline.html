@@ -1,0 +1,1092 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-CN" data-default-color-scheme=auto>
+
+
+
+<head>
+  <meta charset="UTF-8">
+
+  <link rel="apple-touch-icon" sizes="76x76" href="http://127.0.0.1:4001/img/favicon.png">
+  <link rel="icon" href="http://127.0.0.1:4001/img/favicon.png">
+  
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
+  <meta http-equiv="x-ua-compatible" content="ie=edge">
+  
+  <meta name="theme-color" content="#2f4154">
+  <meta name="author" content="Frank Wang">
+  <meta name="keywords" content="">
+  
+    <meta name="description" content=".gallery-grid {   display: grid;   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));   gap: 12px;   margin-top: 20px; } .gallery-grid a {   display: block;   overflow: hidden;   border-">
+<meta property="og:type" content="website">
+<meta property="og:title" content="相册">
+<meta property="og:url" content="https://ffrankwang.github.io/gallery/index.html">
+<meta property="og:site_name" content="Frank的博客">
+<meta property="og:description" content=".gallery-grid {   display: grid;   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));   gap: 12px;   margin-top: 20px; } .gallery-grid a {   display: block;   overflow: hidden;   border-">
+<meta property="og:locale" content="zh_CN">
+<meta property="article:published_time" content="2026-05-23T11:07:34.000Z">
+<meta property="article:modified_time" content="2026-12-17T06:06:09.431Z">
+<meta property="article:author" content="Frank Wang">
+<meta name="twitter:card" content="summary_large_image">
+  
+  
+  
+  <title>相册 - Frank的博客</title>
+
+  <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/css/bootstrap.min.css" />
+
+
+
+
+
+<!-- 主题依赖的图标库，不要自行修改 -->
+<!-- Do not modify the link that theme dependent icons -->
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1749284_5i9bdhy70f8.css">
+
+
+
+<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1736178_k526ubmyhba.css">
+
+
+<link  rel="stylesheet" href="http://127.0.0.1:4001/css/main.css" />
+
+
+  <link id="highlight-css" rel="stylesheet" href="http://127.0.0.1:4001/css/highlight.css" />
+  
+    <link id="highlight-css-dark" rel="stylesheet" href="http://127.0.0.1:4001/css/highlight-dark.css" />
+  
+
+
+
+  
+<link rel="stylesheet" href="http://127.0.0.1:4001/css/custom.css">
+
+
+
+  <script id="fluid-configs">
+    var Fluid = window.Fluid || {};
+    Fluid.ctx = Object.assign({}, Fluid.ctx)
+    var CONFIG = {"hostname":"ffrankwang.github.io","root":"/","version":"1.9.9","typing":{"enable":false,"typeSpeed":70,"cursorChar":"_","loop":false,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"right","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"expand_all":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":false,"follow_dnt":true,"baidu":null,"google":null,"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"openkounter":{"server_url":"https://open-kounter.mintimate.cn","path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null},"gtag":null,"woyaola":null,"cnzz":null},"search_path":"/local-search.xml","include_content_in_search":true};
+
+    if (CONFIG.web_analytics.follow_dnt) {
+      var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+      Fluid.ctx.dnt = dntVal && (dntVal.startsWith('1') || dntVal.startsWith('yes') || dntVal.startsWith('on'));
+    }
+  </script>
+  <script  src="http://127.0.0.1:4001/js/utils.js" ></script>
+  <script  src="http://127.0.0.1:4001/js/color-schema.js" ></script>
+  
+
+
+  
+<meta name="generator" content="Hexo 8.1.2"></head>
+
+
+<body>
+  
+
+  <header>
+    
+
+<div class="header-inner" style="height: 60vh;">
+  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="http://127.0.0.1:4001/">
+      <strong>Frank 的博客</strong>
+    </a>
+
+    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
+            data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="animated-icon"><span></span><span></span><span></span></div>
+    </button>
+
+    <!-- Collapsible content (desktop) -->
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ml-auto text-center">
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="http://127.0.0.1:4001/" target="_self">
+                <i class="iconfont icon-home-fill"></i>
+                <span>首页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="http://127.0.0.1:4001/archives/" target="_self">
+                <i class="iconfont icon-archive-fill"></i>
+                <span>归档</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="gallery-timeline.html" target="_self">
+                <i class="iconfont icon-image"></i>
+                <span>相册</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="http://127.0.0.1:4001/categories/" target="_self">
+                <i class="iconfont icon-category-fill"></i>
+                <span>分类</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="moments.html" target="_self">
+                <i class="iconfont icon-pen"></i>
+                <span>片刻</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="http://127.0.0.1:4001/about/" target="_self">
+                <i class="iconfont icon-user-fill"></i>
+                <span>关于</span>
+              </a>
+            </li>
+          
+        
+        
+          <li class="nav-item" id="search-btn">
+            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <i class="iconfont icon-search"></i>
+            </a>
+          </li>
+          
+        
+        
+          <li class="nav-item" id="color-toggle-btn">
+            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
+              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile grid menu overlay -->
+<div id="mobile-grid-menu" class="d-lg-none">
+  <div class="mobile-grid-menu-inner">
+    <div class="container">
+      <div class="row">
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="http://127.0.0.1:4001/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-home-fill"></i>
+                  <span>首页</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="http://127.0.0.1:4001/archives/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-archive-fill"></i>
+                  <span>归档</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="gallery-timeline.html" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-image"></i>
+                  <span>相册</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="http://127.0.0.1:4001/categories/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-category-fill"></i>
+                  <span>分类</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="moments.html" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-pen"></i>
+                  <span>片刻</span>
+                </div>
+              </a>
+            </div>
+          
+        
+          
+          
+          
+          
+            <div class="col-4 mobile-grid-cell">
+              <a href="http://127.0.0.1:4001/about/" target="_self">
+                <div class="mobile-grid-item">
+                  <i class="iconfont icon-user-fill"></i>
+                  <span>关于</span>
+                </div>
+              </a>
+            </div>
+          
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-search-btn">
+            <a href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-search"></i>
+                <span>搜索</span>
+              </div>
+            </a>
+          </div>
+        
+        
+          <div class="col-4 mobile-grid-cell" id="mobile-color-toggle-btn"
+               data-label-light="开灯"
+               data-label-dark="关灯">
+            <a href="javascript:;" aria-label="Color Toggle">
+              <div class="mobile-grid-item">
+                <i class="iconfont icon-dark" id="mobile-color-toggle-icon"></i>
+                <span id="mobile-color-toggle-label">关灯</span>
+              </div>
+            </a>
+          </div>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+
+<div id="banner" class="banner" parallax=true
+     style="background: url('http://127.0.0.1:4001/img/default.jpg') no-repeat center center; background-size: cover;">
+  <div class="full-bg-img">
+    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
+      <div class="banner-text text-center fade-in-up">
+        <div class="h2">
+          
+            <span id="subtitle">相册</span>
+          
+        </div>
+
+        
+      </div>
+
+      
+    </div>
+  </div>
+</div>
+
+
+
+</div>
+
+  </header>
+
+  <main>
+    
+      <div class="container nopadding-x-md">
+        <div id="board"
+          >
+          
+          <div class="container">
+            <div class="row">
+              <div class="col-12 col-md-10 m-auto">
+                
+
+<article class="page-content gallery-demo">
+<style>
+.gallery-demo {
+  --gd-page: #ffffff;
+  --gd-surface: #f5f7f9;
+  --gd-card: #ffffff;
+  --gd-ink: #263544;
+  --gd-muted: #74818d;
+  --gd-line: rgba(38, 53, 68, .10);
+  --gd-chip: rgba(39, 54, 68, .055);
+  --gd-chip-hover: rgba(39, 54, 68, .09);
+  --gd-accent: #3f88ad;
+  --gd-accent-ink: #ffffff;
+  --gd-glass: rgba(255, 255, 255, .88);
+  color: var(--gd-ink);
+}
+html[data-user-color-scheme="dark"] .gallery-demo {
+  --gd-page: #252d38;
+  --gd-surface: #2c3745;
+  --gd-card: #2b3643;
+  --gd-ink: #e8eef5;
+  --gd-muted: #9eacba;
+  --gd-line: rgba(255, 255, 255, .09);
+  --gd-chip: rgba(255, 255, 255, .06);
+  --gd-chip-hover: rgba(255, 255, 255, .11);
+  --gd-accent: #8ac9e2;
+  --gd-accent-ink: #172833;
+  --gd-glass: rgba(37, 45, 56, .88);
+}
+.gallery-demo *, .gallery-demo *::before, .gallery-demo *::after { box-sizing: border-box; }
+.gallery-demo .demo-note {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 9px;
+  margin: 0 0 28px; padding: 10px 13px;
+  border: 1px dashed var(--gd-line); border-radius: 12px;
+  color: var(--gd-muted); font-size: 12px; line-height: 1.5; letter-spacing: .015em;
+}
+.gallery-demo .demo-note__tag {
+  display: inline-flex; align-items: center; padding: 3px 9px;
+  border-radius: 999px; background: var(--gd-accent); color: var(--gd-accent-ink);
+  font-size: 10px; font-weight: 700; letter-spacing: .12em;
+}
+.gallery-demo .demo-note__dot { width: 3px; height: 3px; border-radius: 50%; background: var(--gd-muted); opacity: .55; }
+.gallery-demo .gallery-hero { margin: 0 0 19px; }
+.gallery-demo .gallery-kicker {
+  margin: 0 0 8px; color: var(--gd-accent);
+  font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase;
+}
+.gallery-demo .gallery-hero__row {
+  display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+  gap: 12px 24px;
+}
+.gallery-demo .gallery-count {
+  margin: 0 0 3px auto; color: var(--gd-muted); font-size: 12px; line-height: 1.5;
+  letter-spacing: .02em; white-space: nowrap;
+}
+.gallery-demo .gallery-toolbar {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px 18px; margin: 0 0 4px;
+}
+.gallery-demo .gallery-filters { display: flex; flex-wrap: wrap; gap: 8px; }
+.gallery-demo .gallery-filter {
+  appearance: none; -webkit-appearance: none; border: 1px solid var(--gd-line);
+  background: transparent; color: var(--gd-muted); border-radius: 999px;
+  padding: 7px 15px 7px 16px; font: inherit; font-size: 13px; line-height: 1.25;
+  cursor: pointer; transition: background .2s ease, color .2s ease, border-color .2s ease;
+}
+.gallery-demo .gallery-filter:hover { background: var(--gd-chip-hover); color: var(--gd-ink); }
+.gallery-demo .gallery-filter:focus-visible { outline: 2px solid var(--gd-accent); outline-offset: 3px; }
+.gallery-demo .gallery-filter[aria-pressed="true"] {
+  background: var(--gd-ink); color: var(--gd-page); border-color: var(--gd-ink);
+}
+.gallery-demo .gallery-filter__count {
+  margin-left: 5px; font-size: 11px; opacity: .55; font-variant-numeric: tabular-nums;
+}
+.gallery-demo .gallery-filter[aria-pressed="true"] .gallery-filter__count { opacity: .65; }
+.gallery-demo .gallery-sort {
+  color: var(--gd-muted); font-size: 12px; letter-spacing: .03em; white-space: nowrap;
+}
+.gallery-demo .gallery-sort__arrow { color: var(--gd-accent); margin-right: 4px; }
+.gallery-demo .gallery-month { margin-top: 28px; }
+.gallery-demo .gallery-month__head {
+  position: sticky; top: 58px; z-index: 5;
+  display: flex; align-items: baseline; justify-content: space-between; gap: 16px;
+  margin-bottom: 9px; padding: 10px 2px 11px;
+  border-bottom: 1px solid var(--gd-line);
+  background: var(--gd-glass);
+  -webkit-backdrop-filter: blur(13px); backdrop-filter: blur(13px);
+}
+.gallery-demo .gallery-month__head h2 {
+  margin: 0; padding: 0; border: 0; font-size: 20px; line-height: 1.35;
+  font-weight: 650; letter-spacing: .025em; color: var(--gd-ink);
+}
+.gallery-demo .gallery-month__count { color: var(--gd-muted); font-size: 12px; letter-spacing: .02em; white-space: nowrap; }
+.gallery-demo .gallery-grid {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px;
+}
+.gallery-demo .gallery-tile {
+  position: relative; display: block; width: 100%; aspect-ratio: 1 / 1;
+  margin: 0; padding: 0; border: 0; border-radius: 7px; overflow: hidden;
+  background: var(--gd-chip); cursor: zoom-in; line-height: 0;
+  appearance: none; -webkit-appearance: none;
+}
+.gallery-demo .gallery-tile img {
+  display: block; width: 100%; height: 100%; object-fit: cover;
+  transition: transform .55s cubic-bezier(.2, .65, .2, 1), filter .25s ease;
+}
+.gallery-demo .gallery-tile:hover img, .gallery-demo .gallery-tile:focus-visible img { transform: scale(1.05); }
+.gallery-demo .gallery-tile:focus-visible { outline: 2px solid var(--gd-accent); outline-offset: 3px; }
+.gallery-demo .gallery-empty {
+  margin: 36px 0 10px; text-align: center; color: var(--gd-muted);
+  font-size: 14px; line-height: 1.8;
+}
+.gallery-demo .photo-lightbox {
+  position: fixed; inset: 0; z-index: 3000;
+  display: flex; flex-direction: column;
+  background: rgba(9, 14, 21, .965); color: #f5f8fb;
+  outline: none;
+}
+.gallery-demo .photo-lightbox[hidden] { display: none; }
+.gallery-demo .pl-close, .gallery-demo .pl-arrow {
+  appearance: none; -webkit-appearance: none; border: 1px solid rgba(255,255,255,.16);
+  background: rgba(30, 43, 57, .58); color: #fff; cursor: pointer;
+  transition: background .2s ease, border-color .2s ease, transform .2s ease;
+}
+.gallery-demo .pl-close:hover, .gallery-demo .pl-arrow:hover { background: rgba(55, 85, 108, .8); border-color: rgba(255,255,255,.3); }
+.gallery-demo .pl-close:focus-visible, .gallery-demo .pl-arrow:focus-visible { outline: 2px solid #8ac9e2; outline-offset: 3px; }
+.gallery-demo .pl-close {
+  position: absolute; top: 18px; right: 18px; z-index: 3;
+  width: 42px; height: 42px; border-radius: 50%; font-size: 26px; line-height: 1;
+}
+.gallery-demo .pl-arrow {
+  position: absolute; top: 50%; z-index: 3; transform: translateY(-50%);
+  width: 46px; height: 64px; border-radius: 14px; font-size: 34px; line-height: 1;
+}
+.gallery-demo .pl-arrow:disabled { opacity: .25; cursor: default; }
+.gallery-demo .pl-arrow--prev { left: 18px; }
+.gallery-demo .pl-arrow--next { right: 18px; }
+.gallery-demo .pl-stage {
+  position: relative; flex: 1; min-height: 0;
+  display: flex; align-items: center; justify-content: center;
+  padding: 64px 72px 12px;
+}
+.gallery-demo .pl-image {
+  display: block; max-width: 1240px; max-height: calc(100vh - 145px);
+  width: auto; height: auto; opacity: 0; border-radius: 5px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .4);
+  transition: opacity .25s ease;
+}
+.gallery-demo .pl-image.is-ready { opacity: 1; }
+.gallery-demo .pl-status {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  padding: 9px 15px; border-radius: 999px; background: rgba(25, 36, 49, .74);
+  color: #dce7f0; font-size: 13px; white-space: nowrap;
+}
+.gallery-demo .pl-status[hidden] { display: none; }
+.gallery-demo .pl-caption {
+  display: flex; align-items: baseline; justify-content: space-between;
+  gap: 14px; padding: 8px 26px 22px; min-height: 50px;
+  color: #dfe9f1; font-size: 13px; line-height: 1.6;
+}
+.gallery-demo .pl-caption__text { text-align: left; }
+.gallery-demo .pl-count { color: #9fb1c2; font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap; letter-spacing: .05em; }
+@media (max-width: 991px) {
+  .gallery-demo .gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
+  .gallery-demo .gallery-month__head { top: 54px; }
+}
+@media (max-width: 767px) {
+  .gallery-demo .gallery-month__head h2 { font-size: 18px; }
+  .gallery-demo .gallery-tile { border-radius: 5px; }
+  .gallery-demo .pl-arrow { width: 38px; height: 54px; font-size: 28px; }
+  .gallery-demo .pl-arrow--prev { left: 7px; }
+  .gallery-demo .pl-arrow--next { right: 7px; }
+  .gallery-demo .pl-stage { padding: 60px 12px 8px; }
+  .gallery-demo .pl-image { max-height: calc(100vh - 150px); }
+  .gallery-demo .pl-caption { padding: 6px 16px 18px; font-size: 12px; }
+  .gallery-demo .pl-close { top: 10px; right: 10px; width: 38px; height: 38px; }
+}
+@media (max-width: 575px) {
+  .gallery-demo .demo-note { margin-bottom: 22px; padding: 9px 11px; font-size: 11px; }
+  .gallery-demo .gallery-hero { margin-bottom: 15px; }
+  .gallery-demo .gallery-grid { gap: 4px; }
+  .gallery-demo .gallery-month { margin-top: 21px; }
+  .gallery-demo .gallery-month__head { top: 51px; margin-bottom: 7px; padding: 8px 1px 9px; }
+  .gallery-demo .gallery-month__head h2 { font-size: 17px; }
+  .gallery-demo .gallery-filter { padding: 6px 12px 6px 13px; font-size: 12px; }
+  .gallery-demo .gallery-filter__count { margin-left: 3px; font-size: 10px; }
+  .gallery-demo .gallery-toolbar { gap: 10px 12px; }
+  .gallery-demo .gallery-sort { font-size: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gallery-demo .gallery-tile img, .gallery-demo .pl-image { transition: none; }
+}
+</style>
+
+<div class="demo-note">
+  <span class="demo-note__tag">DESIGN</span>
+  <span>Phase 1 · 相册月份时间线</span>
+  <span class="demo-note__dot" aria-hidden="true"></span>
+  <span>图片来自现有相册，月份/分类/文案为演示数据</span>
+</div>
+
+<header class="gallery-hero">
+  <p class="gallery-kicker">GALLERY · TIMELINE</p>
+  <div class="gallery-hero__row">
+    <p class="gallery-count" id="gallerySummary" aria-live="polite">24 张照片 · 3 个月</p>
+  </div>
+</header>
+
+<div class="gallery-toolbar">
+  <div class="gallery-filters" role="group" aria-label="按分类筛选">
+    <button type="button" class="gallery-filter" data-filter="all" aria-pressed="true">全部<span class="gallery-filter__count" data-count="all"></span></button>
+    <button type="button" class="gallery-filter" data-filter="travel" aria-pressed="false">旅行<span class="gallery-filter__count" data-count="travel"></span></button>
+    <button type="button" class="gallery-filter" data-filter="daily" aria-pressed="false">日常<span class="gallery-filter__count" data-count="daily"></span></button>
+    <button type="button" class="gallery-filter" data-filter="light" aria-pressed="false">光影<span class="gallery-filter__count" data-count="light"></span></button>
+  </div>
+  <span class="gallery-sort"><span class="gallery-sort__arrow" aria-hidden="true">↓</span>最新在前</span>
+</div>
+
+<div id="galleryTimeline"></div>
+
+<div class="photo-lightbox" id="photoLightbox" role="dialog" aria-modal="true" aria-label="照片查看器" hidden>
+  <button type="button" class="pl-close" id="lightboxClose" aria-label="关闭照片查看器">×</button>
+  <button type="button" class="pl-arrow pl-arrow--prev" id="lightboxPrev" aria-label="上一张">‹</button>
+  <div class="pl-stage" id="lightboxStage">
+    <span class="pl-status" id="lightboxStatus" role="status">载入中…</span>
+    <img class="pl-image" id="lightboxImage" alt="">
+  </div>
+  <button type="button" class="pl-arrow pl-arrow--next" id="lightboxNext" aria-label="下一张">›</button>
+  <div class="pl-caption">
+    <span class="pl-caption__text" id="lightboxCaption"></span>
+    <span class="pl-count" id="lightboxCount"></span>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var photos = [
+    {
+        "id": "DSC_1896",
+        "file": "DSC_1896.jpg",
+        "date": "2025-12-14",
+        "cats": [
+            "travel",
+            "light"
+        ]
+    },
+    {
+        "id": "DSC_1817",
+        "file": "DSC_1817.jpg",
+        "date": "2025-12-14",
+        "cats": [
+            "travel",
+            "daily"
+        ]
+    },
+    {
+        "id": "DSC_1771",
+        "file": "DSC_1771.jpg",
+        "date": "2025-12-11",
+        "cats": [
+            "daily",
+            "light"
+        ]
+    },
+    {
+        "id": "DSC_1748",
+        "file": "DSC_1748.jpg",
+        "date": "2025-12-09",
+        "cats": [
+            "travel"
+        ]
+    },
+    {
+        "id": "DSC_1801",
+        "file": "DSC_1801.jpg",
+        "date": "2025-12-08",
+        "cats": [
+            "daily"
+        ]
+    },
+    {
+        "id": "DSC_1912",
+        "file": "DSC_1912.jpg",
+        "date": "2025-12-06",
+        "cats": [
+            "daily",
+            "light"
+        ]
+    },
+    {
+        "id": "DSC_1886",
+        "file": "DSC_1886.jpg",
+        "date": "2025-12-05",
+        "cats": [
+            "travel"
+        ]
+    },
+    {
+        "id": "DSC_1881",
+        "file": "DSC_1881.jpg",
+        "date": "2025-12-02",
+        "cats": [
+            "daily",
+            "light"
+        ]
+    },
+    {
+        "id": "DSC_1878",
+        "file": "DSC_1878.jpg",
+        "date": "2025-11-29",
+        "cats": [
+            "travel"
+        ]
+    },
+    {
+        "id": "DSC_1876",
+        "file": "DSC_1876.jpg",
+        "date": "2025-11-24",
+        "cats": [
+            "travel",
+            "daily"
+        ]
+    },
+    {
+        "id": "DSC_1758",
+        "file": "DSC_1758.jpg",
+        "date": "2025-11-22",
+        "cats": [
+            "daily"
+        ]
+    },
+    {
+        "id": "DSC_1788",
+        "file": "DSC_1788.jpg",
+        "date": "2025-11-18",
+        "cats": [
+            "travel",
+            "light"
+        ]
+    },
+    {
+        "id": "DSC_1798",
+        "file": "DSC_1798.jpg",
+        "date": "2025-11-16",
+        "cats": [
+            "light"
+        ]
+    },
+    {
+        "id": "DSC_1803",
+        "file": "DSC_1803.jpg",
+        "date": "2025-11-12",
+        "cats": [
+            "travel"
+        ]
+    },
+    {
+        "id": "DSC_1813",
+        "file": "DSC_1813.jpg",
+        "date": "2025-11-09",
+        "cats": [
+            "daily",
+            "light"
+        ]
+    },
+    {
+        "id": "DSC_1819",
+        "file": "DSC_1819.jpg",
+        "date": "2025-11-03",
+        "cats": [
+            "travel",
+            "daily"
+        ]
+    },
+    {
+        "id": "DSC_1816",
+        "file": "DSC_1816.jpg",
+        "date": "2025-10-27",
+        "cats": [
+            "travel"
+        ]
+    },
+    {
+        "id": "DSC_1822",
+        "file": "DSC_1822.jpg",
+        "date": "2025-10-25",
+        "cats": [
+            "daily"
+        ]
+    },
+    {
+        "id": "DSC_1745",
+        "file": "DSC_1745.jpg",
+        "date": "2025-10-20",
+        "cats": [
+            "travel",
+            "light"
+        ]
+    },
+    {
+        "id": "DSC_1743",
+        "file": "DSC_1743.jpg",
+        "date": "2025-10-18",
+        "cats": [
+            "light"
+        ]
+    },
+    {
+        "id": "DSC_1739",
+        "file": "DSC_1739.jpg",
+        "date": "2025-10-14",
+        "cats": [
+            "travel",
+            "daily"
+        ]
+    },
+    {
+        "id": "DSC_1734",
+        "file": "DSC_1734.jpg",
+        "date": "2025-10-11",
+        "cats": [
+            "travel"
+        ]
+    },
+    {
+        "id": "DSC_1731",
+        "file": "DSC_1731.jpg",
+        "date": "2025-10-07",
+        "cats": [
+            "daily"
+        ]
+    },
+    {
+        "id": "DSC_1726",
+        "file": "DSC_1726.jpg",
+        "date": "2025-10-02",
+        "cats": [
+            "travel",
+            "light"
+        ]
+    }
+];
+  var categoryLabels = { travel: '旅行', daily: '日常', light: '光影' };
+  var photoBase = 'https://ffrankwang.github.io/img/gallery/';
+  var activeFilter = 'all';
+  var visiblePhotos = photos.slice();
+  var currentIndex = -1;
+  var previousFocus = null;
+  var previousBodyOverflow = '';
+
+  var timeline = document.getElementById('galleryTimeline');
+  var summary = document.getElementById('gallerySummary');
+  var filters = Array.prototype.slice.call(document.querySelectorAll('.gallery-filter'));
+  var lightbox = document.getElementById('photoLightbox');
+  var lightboxImage = document.getElementById('lightboxImage');
+  var lightboxCaption = document.getElementById('lightboxCaption');
+  var lightboxCount = document.getElementById('lightboxCount');
+  var lightboxStatus = document.getElementById('lightboxStatus');
+  var lightboxClose = document.getElementById('lightboxClose');
+  var lightboxPrev = document.getElementById('lightboxPrev');
+  var lightboxNext = document.getElementById('lightboxNext');
+  var lightboxStage = document.getElementById('lightboxStage');
+
+  function escapeHTML(value) {
+    return String(value).replace(/[&<>"']/g, function (ch) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch];
+    });
+  }
+
+  function formatMonth(month) {
+    var parts = month.split('-');
+    return Number(parts[0]) + '年' + Number(parts[1]) + '月';
+  }
+
+  function formatDate(date) {
+    var parts = date.split('-');
+    return Number(parts[0]) + '年' + Number(parts[1]) + '月' + Number(parts[2]) + '日';
+  }
+
+  function countFor(key) {
+    if (key === 'all') return photos.length;
+    return photos.filter(function (photo) { return photo.cats.indexOf(key) !== -1; }).length;
+  }
+
+  function refreshFilterCounts() {
+    filters.forEach(function (button) {
+      button.querySelector('.gallery-filter__count').textContent = countFor(button.getAttribute('data-filter'));
+    });
+  }
+
+  function setActiveFilter(key) {
+    activeFilter = key;
+    filters.forEach(function (button) {
+      button.setAttribute('aria-pressed', button.getAttribute('data-filter') === key ? 'true' : 'false');
+    });
+  }
+
+  function render() {
+    visiblePhotos = photos.filter(function (photo) {
+      return activeFilter === 'all' || photo.cats.indexOf(activeFilter) !== -1;
+    });
+
+    var groups = {};
+    var order = [];
+    visiblePhotos.forEach(function (photo) {
+      var month = photo.date.slice(0, 7);
+      if (!groups[month]) { groups[month] = []; order.push(month); }
+      groups[month].push(photo);
+    });
+    order.sort(function (a, b) { return b.localeCompare(a); });
+
+    var html = '';
+    order.forEach(function (month) {
+      var group = groups[month];
+      html += '<section class="gallery-month" aria-labelledby="month-' + month + '">';
+      html += '<header class="gallery-month__head"><h2 id="month-' + month + '">' + formatMonth(month) + '</h2>';
+      html += '<span class="gallery-month__count">' + group.length + ' 张</span></header>';
+      html += '<div class="gallery-grid">';
+      group.forEach(function (photo) {
+        var index = visiblePhotos.indexOf(photo);
+        var cats = photo.cats.map(function (cat) { return categoryLabels[cat] || cat; }).join('、');
+        var label = '查看照片 ' + photo.file + '，' + formatDate(photo.date) + '，分类：' + cats;
+        html += '<button type="button" class="gallery-tile" data-index="' + index + '" aria-label="' + escapeHTML(label) + '">';
+        html += '<img src="' + photoBase + 'thumb/' + photo.file + '" alt="' + escapeHTML('相册照片 ' + photo.file) + '" loading="lazy" decoding="async" width="500" height="500">';
+        html += '</button>';
+      });
+      html += '</div></section>';
+    });
+
+    if (!html) {
+      html = '<p class="gallery-empty">这个分类里还没有照片。</p>';
+    }
+    timeline.innerHTML = html;
+    summary.textContent = visiblePhotos.length + ' 张照片 · ' + order.length + ' 个月';
+  }
+
+  function updateLightbox() {
+    if (currentIndex < 0 || !visiblePhotos.length) return;
+    var photo = visiblePhotos[currentIndex];
+    lightboxImage.classList.remove('is-ready');
+    lightboxStatus.hidden = false;
+    lightboxStatus.textContent = '载入中…';
+    lightboxImage.alt = '照片：' + photo.file;
+    lightboxImage.src = photoBase + 'display/' + photo.file;
+    var cats = photo.cats.map(function (cat) { return categoryLabels[cat] || cat; }).join(' · ');
+    lightboxCaption.textContent = formatDate(photo.date) + '  ·  ' + cats;
+    lightboxCount.textContent = (currentIndex + 1) + ' / ' + visiblePhotos.length;
+    var multiple = visiblePhotos.length > 1;
+    lightboxPrev.disabled = !multiple;
+    lightboxNext.disabled = !multiple;
+
+    [-1, 1].forEach(function (delta) {
+      if (!multiple) return;
+      var item = visiblePhotos[(currentIndex + delta + visiblePhotos.length) % visiblePhotos.length];
+      if (item) { var preload = new Image(); preload.src = photoBase + 'display/' + item.file; }
+    });
+  }
+
+  lightboxImage.addEventListener('load', function () {
+    lightboxImage.classList.add('is-ready');
+    lightboxStatus.hidden = true;
+  });
+
+  lightboxImage.addEventListener('error', function () {
+    lightboxStatus.hidden = false;
+    lightboxStatus.textContent = '图片加载失败，请检查网络后重试';
+  });
+
+  function openLightbox(index) {
+    if (index < 0 || index >= visiblePhotos.length) return;
+    previousFocus = document.activeElement;
+    currentIndex = index;
+    previousBodyOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    lightbox.hidden = false;
+    updateLightbox();
+    lightboxClose.focus();
+  }
+
+  function closeLightbox() {
+    lightbox.hidden = true;
+    lightboxImage.src = '';
+    lightboxImage.classList.remove('is-ready');
+    lightboxStatus.hidden = true;
+    currentIndex = -1;
+    document.body.style.overflow = previousBodyOverflow;
+    if (previousFocus && typeof previousFocus.focus === 'function') previousFocus.focus();
+  }
+
+  function stepLightbox(delta) {
+    if (visiblePhotos.length < 2) return;
+    currentIndex = (currentIndex + delta + visiblePhotos.length) % visiblePhotos.length;
+    updateLightbox();
+  }
+
+  filters.forEach(function (button) {
+    button.addEventListener('click', function () {
+      setActiveFilter(button.getAttribute('data-filter'));
+      render();
+    });
+  });
+
+  timeline.addEventListener('click', function (event) {
+    var tile = event.target.closest ? event.target.closest('.gallery-tile') : null;
+    if (!tile || !timeline.contains(tile)) return;
+    openLightbox(Number(tile.getAttribute('data-index')));
+  });
+
+  lightboxClose.addEventListener('click', closeLightbox);
+  lightboxPrev.addEventListener('click', function () { stepLightbox(-1); });
+  lightboxNext.addEventListener('click', function () { stepLightbox(1); });
+
+  lightbox.addEventListener('click', function (event) {
+    if (event.target === lightbox || event.target === lightboxStage) closeLightbox();
+  });
+
+  document.addEventListener('keydown', function (event) {
+    if (lightbox.hidden) return;
+    if (event.key === 'Escape') { event.preventDefault(); closeLightbox(); }
+    else if (event.key === 'ArrowLeft') { event.preventDefault(); stepLightbox(-1); }
+    else if (event.key === 'ArrowRight') { event.preventDefault(); stepLightbox(1); }
+  });
+
+  refreshFilterCounts();
+  setActiveFilter('all');
+  render();
+})();
+</script>
+</article>
+
+
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    
+
+    
+      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
+        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
+      </a>
+    
+
+    
+      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
+     aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+    <div class="modal-content">
+      <div class="modal-header text-center">
+        <h4 class="modal-title w-100 font-weight-bold">搜索</h4>
+        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body mx-3">
+        <div class="md-form mb-5">
+          <input type="text" id="local-search-input" class="form-control validate">
+          <label data-error="x" data-success="v" for="local-search-input">关键词</label>
+        </div>
+        <div class="list-group" id="local-search-result"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+    
+
+    
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+  
+    <div class="footer-content">
+       <a href="https://hexo.io" target="_blank" rel="nofollow noopener"><span>Hexo</span></a> <i class="iconfont icon-love"></i> <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener"><span>Fluid</span></a> 
+    </div>
+  
+  
+  
+</div>
+
+  </footer>
+
+  <!-- Scripts -->
+  
+  <script  src="https://cdn.jsdelivr.net/npm/nprogress@0.2.0/nprogress.min.js" ></script>
+  <link  rel="stylesheet" href="https://cdn.jsdelivr.net/npm/nprogress@0.2.0/nprogress.min.css" />
+
+  <script>
+    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
+    NProgress.start()
+    window.addEventListener('load', function() {
+      NProgress.done();
+    })
+  </script>
+
+
+<script  src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js" ></script>
+<script  src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.min.js" ></script>
+<script  src="http://127.0.0.1:4001/js/events.js" ></script>
+<script  src="http://127.0.0.1:4001/js/plugins.js" ></script>
+
+
+
+
+
+  
+    <script  src="http://127.0.0.1:4001/js/img-lazyload.js" ></script>
+  
+
+
+
+
+  <script  src="http://127.0.0.1:4001/js/local-search.js" ></script>
+
+
+
+
+
+<!-- 主题的启动项，将它保持在最底部 -->
+<!-- the boot of the theme, keep it at the bottom -->
+<script  src="http://127.0.0.1:4001/js/boot.js" ></script>
+
+
+  
+
+  <noscript>
+    <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
+  </noscript>
+</body>
+</html>

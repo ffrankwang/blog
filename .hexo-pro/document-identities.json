@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "documentId": "c0ce4f69-f384-4619-8bc1-d77845efda6b",
+      "kind": "Post",
+      "source": "_posts/17年的书单.md",
+      "fingerprint": "a071edd19ebd60412b96c45d619c83fd09bf6b1ce7afc0d8ebc7f1d611cd93ff"
+    },
+    {
+      "documentId": "ebeee0dd-f721-4ef6-b1e9-408e8c9f7787",
+      "kind": "Post",
+      "source": "_posts/Fastdfs-Nginx安装配置文件服务器.md",
+      "fingerprint": "4c968fa928589806dc763f8c5fde0a4c857a376e86bc49830d42fb2af85d4ff6"
+    },
+    {
+      "documentId": "751b5b25-8312-4fc5-bd3d-9cc313246775",
+      "kind": "Post",
+      "source": "_posts/book-list.md",
+      "fingerprint": "0a8c94d810408c251e5bf77548345ad464600bd891a405155553d43c1607232f"
+    },
+    {
+      "documentId": "4adf58c0-48d8-4de0-875d-e8ea0604a34c",
+      "kind": "Post",
+      "source": "_posts/direction.md",
+      "fingerprint": "937ad9f981dd8968704b95643505b69634cb242c97d6d5e89973af05cc6c0212"
+    },
+    {
+      "documentId": "3dc8f769-2b2c-43de-89ee-0b49e3eb0b35",
+      "kind": "Post",
+      "source": "_posts/vibe-codeing.md",
+      "fingerprint": "a5e93696c81b92375b97800592d25922398a18ceaada3171eecab997c998e8dd"
+    },
+    {
+      "documentId": "a31b8ff7-0f31-485b-9ebe-0cd60f72205b",
+      "kind": "Post",
+      "source": "_posts/宇宙的结构.md",
+      "fingerprint": "e896c9a914d16c7cb1e723a0de18792361ae899567c3565eebdb2ff736093157"
+    },
+    {
+      "documentId": "e57b483a-e576-484d-9de8-9957e3efcb83",
+      "kind": "Post",
+      "source": "_posts/我的电台.md",
+      "fingerprint": "83a35f843faaa5f3b42f25f8422dd093e0f9e464b2113d390123167b5f2439c6"
+    },
+    {
+      "documentId": "bcf64080-3832-485c-8032-7d9eab70c545",
+      "kind": "Post",
+      "source": "_posts/怎样让生活更有趣.md",
+      "fingerprint": "d509459850f89658860fe790fc6e9083293ca76c907fe614be59917b5dbfdb5c"
+    },
+    {
+      "documentId": "06955cf9-e4c2-43e9-92eb-7700a271e814",
+      "kind": "Post",
+      "source": "_posts/空白.md",
+      "fingerprint": "93b662b0c21328d450f9cda7e0d89b14e277b75b6119a41d77d8a36aa47c8ed8"
+    },
+    {
+      "documentId": "2f4dc1fb-26dd-44c4-8103-c82929b1b090",
+      "kind": "Post",
+      "source": "_posts/自控力.md",
+      "fingerprint": "6b7ef6c65237fbc50e343b9bb010f73f6b0d99dc29c8ea7308f4aebaddfb0ec9"
+    },
+    {
+      "documentId": "14bb144b-7fae-4470-965a-bff532c8a55e",
+      "kind": "Post",
+      "source": "_posts/观影计划.md",
+      "fingerprint": "5bb65511fe79fc0eb00b4cc41cbf1d5443b4471423218b73e10e83005f64bd90"
+    },
+    {
+      "documentId": "d2805972-1d57-4351-93d3-59c6957e6e2c",
+      "kind": "Post",
+      "source": "_posts/转战ubuntu.md",
+      "fingerprint": "001da4eb1b53033a0e1e7663b9f52eb74c2a824b720ca1599cb4602afbb5b5cf"
+    },
+    {
+      "documentId": "c38c20c7-c37e-4110-b7b9-5a5fc70c71d5",
+      "kind": "Page",
+      "source": "gallery.json",
+      "fingerprint": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "documentId": "e9d914ed-88b9-48e3-8f73-64bf627a772f",
+      "kind": "Page",
+      "source": "about/index.md",
+      "fingerprint": "ea256b4f622b655b3b381d62ee8146797282557d031056fb9df57e02cc9b80c6"
+    },
+    {
+      "documentId": "4d35ac90-b336-410e-a4b4-369434a3a089",
+      "kind": "Page",
+      "source": "css/custom.css",
+      "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "documentId": "0ebf607b-53ea-4358-87b9-0ae22b7b74d2",
+      "kind": "Page",
+      "source": "gallery/index.md",
+      "fingerprint": "d8010f53daea13752d4161ce0fc5becb79456b76107bee6bf232a80b2e3b5da6"
+    },
+    {
+      "documentId": "33b77d5c-4b29-419e-85df-1d6aed939fc6",
+      "kind": "Page",
+      "source": "instagram/index.md",
+      "fingerprint": "4ad995f87be332b473ebbf5c3d2ba08dbfa300bae81c2f4aa00514aafb0249cc"
+    },
+    {
+      "documentId": "9d47738a-a6bd-49fc-a8de-e98039cba6d2",
+      "kind": "Page",
+      "source": "resume/index.md",
+      "fingerprint": "a65c6e63ffa2fb25589a79d1ddfd7a34ffe4bd07c11e16075dbef257d24da849"
+    },
+    {
+      "documentId": "6d56ffa6-db2b-4fd1-aac9-e43375584844",
+      "kind": "Page",
+      "source": "tags/index.md",
+      "fingerprint": "ae99a62d7d399f62263bc148b2d87873013b31f6714a6321c988ecd78038a670"
+    },
+    {
+      "documentId": "8480f96c-6728-4bcb-aac2-8eca0316f36d",
+      "kind": "Page",
+      "source": "css/gallery.css",
+      "fingerprint": "2d0e4881b8cdcc0d47b9ec211bb2e7ed3923745193eed75647e391a4bc356180"
+    },
+    {
+      "documentId": "acf907c4-712f-410d-be59-9f0e3563f41e",
+      "kind": "Page",
+      "source": "css/moments.css",
+      "fingerprint": "b1dce0d56bda19cdc60fd105f2d303ad502ae8d0e3ce6e9e4f0b00c1b63f2c37"
+    },
+    {
+      "documentId": "6acbc251-3417-463c-bdc7-024e89f664e0",
+      "kind": "Page",
+      "source": "js/gallery.js",
+      "fingerprint": "2e36743631c8c183299226ec6a219bca70c35f4a3404b683752cbb209b806ee5"
+    },
+    {
+      "documentId": "d536a9e8-8265-4356-8d98-b71e7fcaa832",
+      "kind": "Page",
+      "source": "moments/index.md",
+      "fingerprint": "6f3bb8bcdc1b72e31d0aad7edcd48e01e8a8f330420d949ce1fb5e5a00e34783"
+    },
+    {
+      "documentId": "d3c6fabd-be17-4aba-8be1-0b4121cd4a66",
+      "kind": "Page",
+      "source": "js/moments.js",
+      "fingerprint": "a32fb5795fd5b02f5934d292c11046a80dce1ae52cef55875750b6303d864dc3"
+    }
+  ]
+}

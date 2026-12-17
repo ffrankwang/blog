@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/img/favicon.png">
+  <title>博客 Studio · 内容管理</title>
+  <link rel="stylesheet" href="/pro/studio/styles.css">
+</head>
+<body>
+  <header class="studio-topbar">
+    <div class="studio-topbar__inner">
+      <a class="studio-brand" href="/pro/studio/gallery" aria-label="回到相册管理">
+        <span class="studio-brand__mark">STUDIO</span>
+        <span class="studio-brand__name">内容管理</span>
+      </a>
+      <nav class="studio-tabs" aria-label="Studio 导航">
+        <a class="studio-tab" data-tab="gallery" href="/pro/studio/gallery">相册管理</a>
+        <a class="studio-tab" data-tab="moments" href="/pro/studio/moments">片刻管理</a>
+      </nav>
+      <div class="studio-topbar__actions">
+        <a class="studio-toplink" href="/pro/">文章管理</a>
+        <a class="studio-toplink" href="/" target="_blank" rel="noopener">查看博客</a>
+        <button class="studio-button studio-button--primary" id="publishButton" type="button">发布到 GitHub</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="studioApp" class="studio-main" aria-live="polite">
+    <div class="studio-loading">正在读取内容…</div>
+  </main>
+
+  <div id="studioToasts" class="toast-stack" aria-live="polite" aria-atomic="false"></div>
+  <dialog id="studioDialog" class="studio-dialog"></dialog>
+
+  <noscript>
+    <div class="studio-noscript">Studio 需要启用 JavaScript。</div>
+  </noscript>
+  <script src="/pro/studio/app.js" defer></script>
+</body>
+</html>

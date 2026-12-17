@@ -1,0 +1,219 @@
+version: 1
+categories: []
+photos:
+  - id: DSC_1896
+    date: '2025-12-14T23:23:28'
+    order: 0
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: manual
+    width: 1920
+    height: 1280
+  - id: DSC_1817
+    date: '2025-12-14T23:17:53'
+    order: 1
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1920
+    height: 1280
+  - id: DSC_1771
+    date: '2025-12-14T23:05:26'
+    order: 2
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1920
+    height: 1280
+  - id: DSC_1748
+    date: '2025-12-14T19:29:49'
+    order: 3
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1920
+    height: 1280
+  - id: DSC_1801
+    date: '2025-12-14T19:29:31'
+    order: 4
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1280
+    height: 1920
+  - id: DSC_1912
+    date: '2025-12-14T19:28:00'
+    order: 5
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1920
+    height: 1280
+  - id: DSC_1886
+    date: '2025-12-14T19:27:22'
+    order: 6
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1920
+    height: 1280
+  - id: DSC_1881
+    date: '2025-12-14T19:26:43'
+    order: 7
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1920
+    height: 1280
+  - id: DSC_1878
+    date: '2025-12-14T19:25:53'
+    order: 8
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1280
+    height: 1920
+  - id: DSC_1876
+    date: '2025-12-14T19:25:24'
+    order: 9
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1920
+    height: 1280
+  - id: DSC_1758
+    date: '2025-12-14T19:23:40'
+    order: 10
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1920
+    height: 1280
+  - id: DSC_1788
+    date: '2025-12-14T19:23:10'
+    order: 11
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1920
+    height: 1280
+  - id: DSC_1798
+    date: '2025-12-14T19:22:33'
+    order: 12
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1920
+    height: 1280
+  - id: DSC_1803
+    date: '2025-12-14T19:21:57'
+    order: 13
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1920
+    height: 1280
+  - id: DSC_1813
+    date: '2025-12-14T19:21:34'
+    order: 14
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1280
+    height: 1920
+  - id: DSC_1819
+    date: '2025-12-14T19:20:24'
+    order: 15
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1280
+    height: 1920
+  - id: DSC_1816
+    date: '2025-12-14T19:19:37'
+    order: 16
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1920
+    height: 1280
+  - id: DSC_1822
+    date: '2025-12-14T19:18:38'
+    order: 17
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1920
+    height: 1280
+  - id: DSC_1745
+    date: '2025-12-07T17:35:29'
+    order: 18
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1280
+    height: 1920
+  - id: DSC_1743
+    date: '2025-12-07T17:35:28'
+    order: 19
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1920
+    height: 1280
+  - id: DSC_1739
+    date: '2025-12-07T17:35:24'
+    order: 20
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1920
+    height: 1280
+  - id: DSC_1734
+    date: '2025-12-07T17:35:22'
+    order: 21
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1920
+    height: 1280
+  - id: DSC_1731
+    date: '2025-12-07T17:35:19'
+    order: 22
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1920
+    height: 1280
+  - id: DSC_1726
+    date: '2025-12-07T17:35:16'
+    order: 23
+    categories: []
+    caption: ''
+    alt: ''
+    dateSource: legacy-mtime
+    width: 1920
+    height: 1280
