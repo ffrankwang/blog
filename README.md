@@ -22,7 +22,7 @@ npx hexo generate    # 生成静态文件到 public/
 
 管理端只在本地 `hexo server` 运行时可用，不会发布到 GitHub Pages。首次使用 Hexo Pro 时需要设置管理账号，或者选择「稍后再设置」。Studio 页面与 Hexo Pro 共用同一登录状态。
 
-管理端二次开发代码位于 `lib/studio/`、`admin/studio/` 和 `scripts/studio-*.js`，**不要直接改 `node_modules/hexo-pro`**。Hexo Pro 固定在 `vendor/hexo-pro-2.1.0-beta.3.tgz`（2.1.0-beta.3）。
+管理端二次开发代码位于 `lib/studio/`、`admin/studio/` 和 `scripts/studio-*.js`，**不要直接改 `node_modules/hexo-pro`**。Hexo Pro 在 `package.json` 中固定为精确版本 `2.1.0-beta.3`，由 `package-lock.json` 锁定安装内容。
 
 ### 相册
 

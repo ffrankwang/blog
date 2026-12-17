@@ -527,7 +527,7 @@ items:
 
 ## 16. 实施结果（2026-12-17）
 
-- 管理端：已安装并固定在 `vendor/hexo-pro-2.1.0-beta.3.tgz`（2.1.0-beta.3）；保留 Hexo Pro 的文章、页面、分类与登录。
+- 管理端：已通过 npm 固定在精确版本 `2.1.0-beta.3`（`package-lock.json` 锁定）；保留 Hexo Pro 的文章、页面、分类与登录。
 - Studio 扩展：`/pro/studio/gallery` 与 `/pro/studio/moments`，并在 Hexo Pro 页面注入 Studio 入口。后端 API 位于 `/studio/api/*`，沿用 Hexo Pro 的登录令牌。
 - 相册：`source/_data/gallery.yml` 为数据源；24 张现有照片的缩略图和显示图已从线上恢复并纳入源码仓库；原图目录仍本地忽略。前台上线按月份分组、多分类筛选、懒加载和大图查看；后台支持上传、分类、编辑、同月拖拽排序、回收站恢复和永久删除。
 - 本地预览：上传图片即时可读；相册前台从 `/studio/data/gallery.json` 刷新数据，片刻前台从 `/studio/data/moments.html` 刷新内容，保存后刷新页面即可看到，无需重启 Hexo。静态构建会生成同名的静态数据文件。

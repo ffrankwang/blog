@@ -12,7 +12,7 @@ Hexo 8.1.2 static blog (Chinese-language, author: Frank Wang) using the Fluid 1.
 
 Additional rules for this repository:
 
-- Hexo Pro is pinned to `vendor/hexo-pro-2.1.0-beta.3.tgz`. Do not edit `node_modules/hexo-pro`; custom behavior lives in `lib/studio/`, `admin/studio/` and `scripts/studio-*.js`.
+- Hexo Pro is pinned to the exact npm version `2.1.0-beta.3` in `package.json` (locked by `package-lock.json`). Do not edit `node_modules/hexo-pro`; custom behavior lives in `lib/studio/`, `admin/studio/` and `scripts/studio-*.js`.
 - Never commit secrets: `sync_config.json`, `.hexo-pro/` runtime sync state, `.studio-backups/`, `.env*` must stay local. Only `.hexo-pro/document-identities.json` is intentionally tracked.
 - The web-optimized gallery images under `source/img/gallery/thumb/` and `source/img/gallery/display/` are tracked in Git on purpose. Do not add them back to `.gitignore`; fresh clones need them for local preview.
 - Photo originals in `gallery-photos/` and `moments-photos/` are local-only and ignored.
@@ -55,7 +55,7 @@ Studio shares Hexo Pro's local login (JWT token in localStorage as `hexoProToken
 - `scripts/studio-content.js` registers the `gallery_timeline` and `moments_timeline` tag plugins.
 - `scripts/studio-data.js` generates `studio/data/gallery.json` and `studio/data/moments.html` during `hexo generate` for the static site.
 - `lib/studio/render.js` builds the server-rendered gallery/moments markup and public JSON.
-- `themes/` contains old unused landscape/yilia themes; the active Fluid theme comes from the npm package `hexo-theme-fluid`.
+- The active Fluid theme comes from the npm package `hexo-theme-fluid`. Unused legacy themes and unreferenced legacy images were removed during repository size cleanup.
 
 ### Studio backend and admin
 
@@ -112,5 +112,5 @@ categories: 技术
 ## Notes
 
 - `npx hexo clean` deletes `db.json` and `public/` with beta.3; if admin changes are unexpectedly not reflected in HTML, stop the server, run `npx hexo clean`, then start the server. The public data endpoints already update dynamically, so this is rarely needed.
-- Old `themes/landscape` and `themes/yilia` are unused; edit Fluid through `_config.fluid.yml` and custom CSS/JS rather than that directory.
+- Edit Fluid through `_config.fluid.yml` and custom CSS/JS; do not re-add unused theme directories or vendor tarballs to the repository.
 - `docs/requirements/2026-12-17-blog-admin-gallery.md` is the confirmed requirements doc (v1.0). `docs/design/` holds the approved static design references.
