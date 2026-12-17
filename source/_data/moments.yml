@@ -6,3 +6,10 @@ items:
     images: []
     createdAt: '2026-12-17T16:59:21'
     deletedAt: null
+  - id: mo_mxrirdou_347a
+    date: '2026-12-17T20:11:17'
+    content: 喜欢你，我是一只眯。
+    images:
+      - /img/moments/mi_mxrir4gp_d5c2.jpg
+    createdAt: '2026-12-17T20:12:04'
+    deletedAt: null
