@@ -217,3 +217,29 @@ photos:
     dateSource: legacy-mtime
     width: 1920
     height: 1280
+  - id: ph_mxrc6n3d_b45d
+    date: '2025-12-28T15:52:39'
+    dateSource: exif
+    order: -1
+    categories: []
+    caption: ''
+    alt: ''
+    width: 1920
+    height: 1280
+    originalName: DSC_2075.jpg
+    createdAt: '2026-12-17T17:08:00'
+    deletedAt: null
+    hasOriginal: true
+  - id: ph_mxrc864f_5d20
+    date: '2025-04-20T15:11:01'
+    dateSource: exif
+    order: 0
+    categories: []
+    caption: ''
+    alt: ''
+    width: 1920
+    height: 1280
+    originalName: _DSC0240.jpg
+    createdAt: '2026-12-17T17:09:11'
+    deletedAt: null
+    hasOriginal: true
