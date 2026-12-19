@@ -13,3 +13,9 @@ items:
       - /img/moments/mi_mxrir4gp_d5c2.jpg
     createdAt: '2026-12-17T20:12:04'
     deletedAt: null
+  - id: mo_mxudd6ch_e69b
+    date: '2026-12-19T20:04:12'
+    content: 雨下了一整天。
+    images: []
+    createdAt: '2026-12-19T20:04:22'
+    deletedAt: null
