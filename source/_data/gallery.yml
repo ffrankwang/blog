@@ -243,3 +243,107 @@ photos:
     createdAt: '2026-12-17T17:09:11'
     deletedAt: null
     hasOriginal: true
+  - id: ph_mxudxzaf_fbd9
+    date: '2026-12-06T15:42:08'
+    dateSource: exif
+    order: 1
+    categories: []
+    caption: ''
+    alt: ''
+    width: 1920
+    height: 1280
+    originalName: DSC_2670.jpg
+    createdAt: '2026-12-19T20:20:33'
+    deletedAt: null
+    hasOriginal: true
+  - id: ph_mxudxzz3_3ba9
+    date: '2026-12-06T15:23:48'
+    dateSource: exif
+    order: 2
+    categories: []
+    caption: ''
+    alt: ''
+    width: 1920
+    height: 1280
+    originalName: DSC_2662.jpg
+    createdAt: '2026-12-19T20:20:34'
+    deletedAt: null
+    hasOriginal: true
+  - id: ph_mxudy0wu_b0e5
+    date: '2026-12-06T15:22:17'
+    dateSource: exif
+    order: 5
+    categories: []
+    caption: ''
+    alt: ''
+    width: 1920
+    height: 1280
+    originalName: DSC_2659.jpg
+    createdAt: '2026-12-19T20:20:36'
+    deletedAt: null
+    hasOriginal: true
+  - id: ph_mxudy1sw_72eb
+    date: '2026-12-06T15:16:45'
+    dateSource: exif
+    order: 4
+    categories: []
+    caption: ''
+    alt: ''
+    width: 1920
+    height: 1280
+    originalName: DSC_2652.jpg
+    createdAt: '2026-12-19T20:20:37'
+    deletedAt: null
+    hasOriginal: true
+  - id: ph_mxudy2n3_c3fb
+    date: '2026-12-06T15:15:25'
+    dateSource: exif
+    order: 3
+    categories: []
+    caption: ''
+    alt: ''
+    width: 1920
+    height: 1280
+    originalName: DSC_2649.jpg
+    createdAt: '2026-12-19T20:20:38'
+    deletedAt: null
+    hasOriginal: true
+  - id: ph_mxudy3lw_3577
+    date: '2026-12-06T14:47:02'
+    dateSource: exif
+    order: 6
+    categories: []
+    caption: ''
+    alt: ''
+    width: 1920
+    height: 1280
+    originalName: DSC_2616.jpg
+    createdAt: '2026-12-19T20:20:39'
+    deletedAt: null
+    hasOriginal: true
+  - id: ph_mxudy4bh_9c4f
+    date: '2026-12-06T14:39:48'
+    dateSource: exif
+    order: 7
+    categories: []
+    caption: ''
+    alt: ''
+    width: 1920
+    height: 1280
+    originalName: DSC_2612.jpg
+    createdAt: '2026-12-19T20:20:40'
+    deletedAt: '2026-12-19T20:21:11'
+    hasOriginal: true
+  - id: ph_mxudy56z_bc17
+    date: '2026-12-06T14:18:14'
+    dateSource: exif
+    order: 0
+    categories: []
+    caption: ''
+    alt: ''
+    width: 1920
+    height: 1280
+    originalName: DSC_2599.jpg
+    createdAt: '2026-12-19T20:20:41'
+    deletedAt: null
+    hasOriginal: true
