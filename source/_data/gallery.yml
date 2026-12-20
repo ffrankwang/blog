@@ -414,3 +414,42 @@ photos:
     createdAt: '2026-12-20T15:01:08'
     deletedAt: null
     hasOriginal: true
+  - id: ph_mxvi8yyi_dbcd
+    date: '2025-12-05T23:41:12'
+    dateSource: exif
+    order: -2
+    categories: []
+    caption: ''
+    alt: ''
+    width: 1920
+    height: 1280
+    originalName: DSC_1719.jpg
+    createdAt: '2026-12-20T15:08:50'
+    deletedAt: '2026-12-20T15:09:00'
+    hasOriginal: true
+  - id: ph_mxvicp6e_716b
+    date: '2025-11-02T17:02:41'
+    dateSource: exif
+    order: 0
+    categories: []
+    caption: ''
+    alt: ''
+    width: 1920
+    height: 1280
+    originalName: DSC_1572.jpg
+    createdAt: '2026-12-20T15:11:45'
+    deletedAt: null
+    hasOriginal: true
+  - id: ph_mxvicps9_d3b6
+    date: '2025-11-02T16:56:10'
+    dateSource: exif
+    order: -1
+    categories: []
+    caption: ''
+    alt: ''
+    width: 1920
+    height: 1280
+    originalName: DSC_1549.jpg
+    createdAt: '2026-12-20T15:11:45'
+    deletedAt: null
+    hasOriginal: true
