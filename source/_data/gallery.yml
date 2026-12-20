@@ -82,6 +82,7 @@ photos:
     dateSource: legacy-mtime
     width: 1280
     height: 1920
+    deletedAt: '2026-12-20T15:00:44'
   - id: DSC_1876
     date: '2025-12-14T19:25:24'
     order: 9
@@ -145,6 +146,7 @@ photos:
     dateSource: legacy-mtime
     width: 1280
     height: 1920
+    deletedAt: '2026-12-20T15:00:31'
   - id: DSC_1816
     date: '2025-12-14T19:19:37'
     order: 16
@@ -345,5 +347,70 @@ photos:
     height: 1280
     originalName: DSC_2599.jpg
     createdAt: '2026-12-19T20:20:41'
+    deletedAt: null
+    hasOriginal: true
+  - id: ph_mxvhyyu2_7e29
+    date: '2026-12-20T12:46:15'
+    dateSource: exif
+    order: -1
+    categories: []
+    caption: ''
+    alt: ''
+    width: 1920
+    height: 1280
+    originalName: DSC_2698.jpg
+    createdAt: '2026-12-20T15:01:04'
+    deletedAt: null
+    hasOriginal: true
+  - id: ph_mxvhyzpo_5998
+    date: '2026-12-20T12:43:32'
+    dateSource: exif
+    order: -2
+    categories: []
+    caption: ''
+    alt: ''
+    width: 1920
+    height: 1280
+    originalName: DSC_2696.jpg
+    createdAt: '2026-12-20T15:01:05'
+    deletedAt: null
+    hasOriginal: true
+  - id: ph_mxvhz0jx_0db9
+    date: '2026-12-20T12:40:39'
+    dateSource: exif
+    order: -3
+    categories: []
+    caption: ''
+    alt: ''
+    width: 1920
+    height: 1280
+    originalName: DSC_2694.jpg
+    createdAt: '2026-12-20T15:01:06'
+    deletedAt: null
+    hasOriginal: true
+  - id: ph_mxvhz188_2b37
+    date: '2026-12-20T12:38:59'
+    dateSource: exif
+    order: -4
+    categories: []
+    caption: ''
+    alt: ''
+    width: 1920
+    height: 1280
+    originalName: DSC_2689.jpg
+    createdAt: '2026-12-20T15:01:07'
+    deletedAt: null
+    hasOriginal: true
+  - id: ph_mxvhz213_d61c
+    date: '2026-12-20T12:37:35'
+    dateSource: exif
+    order: -5
+    categories: []
+    caption: ''
+    alt: ''
+    width: 1920
+    height: 1280
+    originalName: DSC_2688.jpg
+    createdAt: '2026-12-20T15:01:08'
     deletedAt: null
     hasOriginal: true
