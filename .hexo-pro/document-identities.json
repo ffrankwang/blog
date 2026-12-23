@@ -144,6 +144,12 @@
       "kind": "Page",
       "source": "js/moments.js",
       "fingerprint": "a32fb5795fd5b02f5934d292c11046a80dce1ae52cef55875750b6303d864dc3"
+    },
+    {
+      "kind": "Post",
+      "source": "_posts/年末深度访谈.md",
+      "documentId": "3d149ddf-d89c-422f-927c-a03a7b720b53",
+      "fingerprint": "ffcf1053e4e919005110fd73707df01b93f5d74d1a4aa29498afb6216e50bbb5"
     }
   ]
 }
