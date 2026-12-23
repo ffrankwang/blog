@@ -22,7 +22,7 @@ Additional rules for this repository:
 
 ```bash
 npm ci
-npx hexo server                    # default http://localhost:4001 (port set in _config.yml)
+npx hexo server                    # default http://localhost:4001 (ip 0.0.0.0 and port 4001 set in _config.yml)
 npx hexo generate                  # build public/
 npx hexo clean                     # clears db.json and public/ (2.1 beta fixes this)
 npx hexo deploy --generate         # build and deploy to GitHub Pages
@@ -37,7 +37,7 @@ Local management pages while `hexo server` is running:
 - `/pro/studio/gallery` — Studio gallery management.
 - `/pro/studio/moments` — Studio moments management.
 
-The local preview also runs as the user-level systemd service `hexo-blog.service` (`~/.config/systemd/user/hexo-blog.service`, port `4001`, auto-started with WSL because systemd and user linger are enabled). Manage it with `systemctl --user status|restart hexo-blog.service` and `journalctl --user -u hexo-blog.service -f`.
+The local preview also runs as the user-level systemd service `hexo-blog.service` (`~/.config/systemd/user/hexo-blog.service`, listening on `0.0.0.0:4001`, auto-started with WSL because systemd and user linger are enabled). Binding IPv4 explicitly is required: Node's default listen binds IPv6 only here, which breaks Windows-side `localhost:4001` forwarding. Manage it with `systemctl --user status|restart hexo-blog.service` and `journalctl --user -u hexo-blog.service -f`.
 
 Studio shares Hexo Pro's local login (JWT token in localStorage as `hexoProToken`). The API lives under `/studio/api/*` and requires that token.
 

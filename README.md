@@ -14,7 +14,7 @@ npx hexo generate    # 生成静态文件到 public/
 
 ### 本地服务（systemd）
 
-本地预览已配置为用户级 systemd 服务 `hexo-blog.service`（配置文件位于 `~/.config/systemd/user/hexo-blog.service`），随 WSL 启动自动运行，监听端口 `4001`：
+本地预览已配置为用户级 systemd 服务 `hexo-blog.service`（配置文件位于 `~/.config/systemd/user/hexo-blog.service`），随 WSL 启动自动运行，监听 `0.0.0.0:4001`（必须显式绑定 IPv4，否则仅监听 IPv6，Windows 侧无法通过 `localhost` 访问）：
 
 ```bash
 systemctl --user status hexo-blog.service     # 查看状态
