@@ -6,19 +6,29 @@
 
 ```bash
 npm ci               # 安装依赖
-npx hexo server      # 启动本地预览，默认端口 4000（若端口被占用可用 -p 指定）
+npx hexo server      # 启动本地预览，默认端口 4001（若端口被占用可用 -p 指定）
 npx hexo generate    # 生成静态文件到 public/
 ```
 
 本地修改内容、配置或主题后，用 `npx hexo clean` 清理缓存再生成即可。
 
+### 本地服务（systemd）
+
+本地预览已配置为用户级 systemd 服务 `hexo-blog.service`（配置文件位于 `~/.config/systemd/user/hexo-blog.service`），随 WSL 启动自动运行，监听端口 `4001`：
+
+```bash
+systemctl --user status hexo-blog.service     # 查看状态
+systemctl --user restart hexo-blog.service    # 重启
+journalctl --user -u hexo-blog.service -f     # 查看日志
+```
+
 ## 管理端
 
 启动 Hexo 服务后访问：
 
-- 文章管理：`http://localhost:4000/pro/`（Hexo Pro）
-- 相册管理：`http://localhost:4000/pro/studio/gallery`
-- 片刻管理：`http://localhost:4000/pro/studio/moments`
+- 文章管理：`http://localhost:4001/pro/`（Hexo Pro）
+- 相册管理：`http://localhost:4001/pro/studio/gallery`
+- 片刻管理：`http://localhost:4001/pro/studio/moments`
 
 管理端只在本地 `hexo server` 运行时可用，不会发布到 GitHub Pages。首次使用 Hexo Pro 时需要设置管理账号，或者选择「稍后再设置」。Studio 页面与 Hexo Pro 共用同一登录状态。
 
