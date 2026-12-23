@@ -74,7 +74,7 @@ Studio shares Hexo Pro's local login (JWT token in localStorage as `hexoProToken
 
 - The Studio top button calls `POST /studio/api/publish`. It runs `git add -A`, commits with a timestamped message, runs `git push origin HEAD` (non-force), then `npx hexo deploy --generate` to publish the generated site to the Pages repository.
 - If source push succeeds but Pages deploy fails, the API reports both states; local changes remain committed. Preview steps are also backed by `.studio-backups/` and `.hexo-pro/cloud-sync/` (if using Hexo Pro's sync page).
-- GitHub authentication uses HTTPS with a Personal Access Token stored via the system `libsecret` credential helper (`git config --global credential.helper libsecret`, backed by KWallet). Studio runs `git push` non-interactively (`GIT_TERMINAL_PROMPT=0`), so a configured credential helper is required. Direct access to `github.com` is unreliable on this network; git is configured to use the local mihomo proxy for GitHub (`git config --global http.https://github.com/.proxy http://127.0.0.1:7890`). Never store tokens or private keys in tracked files.
+- GitHub authentication uses HTTPS with a Personal Access Token stored in Windows Credential Manager via `/home/frank/bin/git-credential-wsl-gcm` (`git config --global credential.helper /home/frank/bin/git-credential-wsl-gcm`). Studio runs `git push` non-interactively (`GIT_TERMINAL_PROMPT=0`), so a configured credential helper is required. Direct access to `github.com` is unreliable on this network; git is configured to use the Windows-side Clash Verge/mihomo proxy, reachable from WSL at `127.0.0.1:7897` (`git config --global http.https://github.com/.proxy http://127.0.0.1:7897`). Never store tokens or private keys in tracked files.
 
 ### Configuration
 
